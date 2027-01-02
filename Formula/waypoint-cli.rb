@@ -1,9 +1,9 @@
 class WaypointCli < Formula
   desc "CLI for Waypoint rooms"
   homepage "https://github.com/danui/homebrew-waypoint"
-  version "0.5.0"
-  url "https://github.com/danui/homebrew-waypoint/releases/download/v0.5.0/waypoint-cli-0.5.0-macos-arm64.tar.gz"
-  sha256 "5803b0268c1761bd58f742506ae86a24cd0ef3d3a91e6098ca307f19a0de98fd"
+  version "0.6.0"
+  url "https://github.com/danui/homebrew-waypoint/releases/download/v0.6.0/waypoint-cli-0.6.0-macos-arm64.tar.gz"
+  sha256 "7371c0f43da7c345ec206eba55e673ef332ef0de60e8905c2f545f885abbfda2"
 
   depends_on :macos
   depends_on arch: :arm64
